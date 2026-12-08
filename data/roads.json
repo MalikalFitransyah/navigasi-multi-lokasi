@@ -1,0 +1,21 @@
+[
+  ["kampus_c_unair", "rs_unair"],
+  ["rs_unair", "galaxy_mall"],
+  ["galaxy_mall", "asrama_haji"],
+  ["galaxy_mall", "bundaran_its"],
+  ["asrama_haji", "bundaran_its"],
+  ["bundaran_its", "masjid_manarul"],
+  ["bundaran_its", "asrama_its"],
+  ["masjid_manarul", "pens"],
+  ["masjid_manarul", "perpustakaan_its"],
+  ["masjid_manarul", "tower2_its"],
+  ["pens", "perpustakaan_its"],
+  ["pens", "pakuwon_city"],
+  ["perpustakaan_its", "tower2_its"],
+  ["tower2_its", "hang_tuah"],
+  ["tower2_its", "pasar_keputih"],
+  ["asrama_its", "hang_tuah"],
+  ["hang_tuah", "pasar_keputih"],
+  ["pasar_keputih", "term_keputih"],
+  ["pasar_keputih", "pakuwon_city"]
+]

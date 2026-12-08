@@ -1,0 +1,16 @@
+[
+  {"id": "kampus_c_unair",  "name": "Kampus C Unair",   "lat": -7.2680, "lng": 112.7840},
+  {"id": "rs_unair",        "name": "RS Unair",         "lat": -7.2695, "lng": 112.7845},
+  {"id": "galaxy_mall",     "name": "Galaxy Mall",      "lat": -7.2754, "lng": 112.7807},
+  {"id": "asrama_haji",     "name": "Asrama Haji",      "lat": -7.2985, "lng": 112.7815},
+  {"id": "bundaran_its",    "name": "Bundaran ITS",     "lat": -7.2862, "lng": 112.7905},
+  {"id": "pens",            "name": "PENS",             "lat": -7.2759, "lng": 112.7945},
+  {"id": "masjid_manarul",  "name": "Masjid Manarul Ilmi", "lat": -7.2822, "lng": 112.7935},
+  {"id": "perpustakaan_its","name": "Perpustakaan ITS", "lat": -7.2815, "lng": 112.7978},
+  {"id": "tower2_its",      "name": "Tower 2 ITS",      "lat": -7.2850, "lng": 112.7962},
+  {"id": "asrama_its",      "name": "Asrama ITS",       "lat": -7.2885, "lng": 112.7898},
+  {"id": "hang_tuah",       "name": "Hang Tuah",        "lat": -7.2925, "lng": 112.7960},
+  {"id": "pasar_keputih",   "name": "Pasar Keputih",    "lat": -7.2895, "lng": 112.8020},
+  {"id": "term_keputih",    "name": "Term. Keputih",    "lat": -7.2958, "lng": 112.8050},
+  {"id": "pakuwon_city",    "name": "Pakuwon City",     "lat": -7.2735, "lng": 112.8025}
+]
