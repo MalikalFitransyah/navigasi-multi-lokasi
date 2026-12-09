@@ -12,7 +12,7 @@ rute yang harus ditempuh, dengan dua cara menjalankan rute: **Sesuai Urutan** da
 
 ![Tampilan aplikasi](assets/tampilanui.png)
 
-![Demo Video](https://github.com/user-attachments/assets/e587302b-b2bb-47cd-a7e3-8770325b0dbd)
+https://github.com/user-attachments/assets/e587302b-b2bb-47cd-a7e3-8770325b0dbd
 
 Tampilan Ui untuk aplikasi ini
 
